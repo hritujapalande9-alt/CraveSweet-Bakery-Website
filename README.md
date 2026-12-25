@@ -1,2 +1,28 @@
-# CraveSweet-Bakery-Website
-My first website project, CraveSweet! – a bakery website built using HTML and CSS. Part of my web development journey, with JavaScript coming soon!
+# CRAVESWEET BAKERY
+
+A bakery website developed for CraveSweet, showcasing delicious cakes and freshly baked treats through a simple and attractive user interface.
+
+## About the Project
+
+CraveSweet is a bakery website designed to create an appealing online presence for a bakery, allowing visitors to explore its offerings and navigate through different sections.
+
+## Sections
+
+- Home
+- Cakes
+- Cart
+- Contact
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Upcoming)
+
+## Developer
+
+Hrituja Palande
+
+## Project Status
+
+In Development
