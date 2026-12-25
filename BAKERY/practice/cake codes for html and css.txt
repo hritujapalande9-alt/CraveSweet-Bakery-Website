@@ -1,0 +1,459 @@
+html code:
+<!Doctype html>
+<html>
+    <head>
+        <title>Bakery Website</title>
+        
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav>
+        <h1><b><i>CraveSweet!</i></b></h1>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Cakes</a></li>
+                <li><a href="#">Cart</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            
+        </nav>
+        <!--Hero section where customers scroll-->
+        <section class="hero">
+            <div class="hero-content">
+             <h1>Take a bite of our freshly baked cakes &<br>
+                 lift up your mood!</h1><br>
+                <h2><i>Indulge in delicious cakes made
+        fresh for every special moment.<br>
+                    Eggless and hygenic!!</i></h2>
+                 <br>
+
+                <button>Order now </button> 
+            
+                <button>Explore our Cakes</button>
+                </div>
+                <img src="/straw.jpeg" alt="strawberry cake pic">
+                </section>
+                <section class="cake">
+                    <h1>Our BestSellers</h1>
+                    <div class="cake_category">
+                        <div class="cake_variety">
+                            <img src="choco.jpeg" alt="chocolate cake"><br>
+                        <h2 class="name">Premium Chocolate Cake</h2>
+                        <button>BUY NOW @499</button>
+                        </div>
+
+                        <div class="cake_variety">
+                        <img src="butterr.jpeg" alt="butterscotch cake"><br>
+                        <h2 class="name">Creamy ButterScotch Cake</h2>
+                        <button>BUY NOW @599</button>
+                        </div>
+
+                        <div class="cake_variety">
+                        <img src="blueberry.webp" alt="blueberry cake"><br>
+                        <h2 class="name">Fresh BlueBerry Cake</h2>
+                        <button>BUY NOW @699</button>
+                        </div> 
+
+
+                    </div>       
+                    </section>
+
+        <section class="extracakes">
+            <h1>More Delicious Cakes</h1>
+            <div class="morecakes">
+                        <div class="cake_explore">
+                            <img src="pineapple.webp" alt="pineapple cake"><br>
+                        <h2 class="name">PineApple Cake</h2>
+                        <button>BUY NOW @699</button>
+                        </div>
+
+                        <div class="cake_explore">
+                        <img src="mouse.webp" alt="mousse cake"><br>
+                        <h2 class="name">Mousse Cake</h2>
+                        <button>BUY NOW @899</button>
+                        </div>
+
+                        <div class="cake_explore">
+                        <img src="rasmalai.webp" alt="rasmalai cake"><br>
+                        <h2 class="name">RasMalai Cake</h2>
+                        <button>BUY NOW @999</button>
+                        </div>
+
+                        <div class="cake_explore">
+                        <img src="Biscoff.jpg" alt="rasmalai cake"><br>
+                        <h2 class="name">Dripping Biscoff Cake</h2>
+                        <button>BUY NOW @1299</button>
+                        </div>  
+
+                    </div>       
+                    </section> 
+        <section class="whycravesweet">
+            <h1>Why Choose CraveSweet ?</h1> 
+            
+
+            <div class="facecards">
+                <div class="insidefacecards">
+                <img src="freshbaked.jpeg" alt="freshbaked symbol"><br>
+                        <i><h2 class="name">Freshly Baked</h2></i>
+                
+                
+                </div>
+            
+                <div class="insidefacecards"> 
+                <img src="eggless.jpeg" alt="eggless symbol"><br>
+                        <i><h2 class="name">Eggless</h2></i> 
+
+           
+              
+                </div>    
+
+                <div class="insidefacecards">
+                <img src="gooding.jpeg" alt="ingredients symbol"><br>
+                        <i><h2 class="name">Good quality ingredients</h2></i>  
+              
+                
+                </div>   
+
+                <div class="insidefacecards">
+                <img src="lovewebp.webp" alt="love symbol"><br>
+                        <i><h2 class="name">Made with love</h2></i> 
+                
+                </div>
+                </section>
+        
+        
+<section class="ending">
+
+    <h1>CraveSweet!</h1>
+
+    <h2>Making every celebration a little sweeter.</h2>
+
+    <div class="ending-links">
+
+        <div>
+            <h2>Quick Links</h2>
+            <ol>
+                <li>Home</li>
+                <li>Bestsellers</li>
+                <li>Our Cakes</li>
+                <li>Contact</li>
+            </ol>
+        </div>
+
+        <div>
+            <h2>Get In Touch</h2>
+            <ol>
+                <li>Email</li>
+                <li>Phone</li>
+                <li>Instagram</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p>
+        © 2026 CraveSweet. All Rights Reserved.<br>
+        Baked with Love!
+    </p>
+
+</section>
+<script src="script.java"></script>
+
+
+
+                    
+
+
+            
+
+            </body>
+           
+
+</html>
+
+css code:
+body{
+    margin: 0;
+}
+h1{
+    margin: 0;
+    color:rgb(191, 104, 41);
+    text-decoration: double;
+    
+
+}
+h2{
+    margin: 0;
+    color:rgb(191, 104, 41);
+    text-decoration: double;
+
+}
+ul{
+    list-style-type: none;
+    /*to remove bullet points*/
+    display: flex;
+    /*to display elements in one line*/
+    gap:20px;
+    /*gap between elements*/
+}
+nav{
+    background-color:rgb(209, 138, 184);
+    display: flex;
+    /*to display elements in one line*/
+
+    justify-content: space-between;
+    /*space between elements*/
+
+    align-items: center;
+    /*alignment at center*/
+
+    padding: 15px 30px;
+    /*give spaces to top bottom ,left right*/
+}
+nav a{
+    text-decoration: none;
+    /*no underline under nav elements*/
+
+    color:rgb(151, 28, 222);
+    /*gives color to nav elements*/
+
+}
+nav a:hover{
+    color:rgb(221, 18, 191);
+}
+/*hover gives color to nav elements when touched*/
+section h1{
+    color:rgb(189, 110, 41);
+
+
+}
+button{
+    justify-content: space-between;
+    padding: 4px 4px;
+    color:rgb(136, 24, 184);
+    background-color: rgb(234, 169, 71);
+    font-weight: 400;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    
+
+}
+.hero img{
+    width: 400px;
+    height: 500px;
+    object-fit: cover;
+    /*tell exact h and w to brows*/
+    border-radius: 10px;
+    /*curves the ends of image*/
+    box-shadow: 0 15px 30px rgb(120, 70, 50,0.18);
+    /*0.18 makes the shadow of background look cleaner*/
+}
+
+    
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(254, 229, 205);
+    padding: 30px 50px;
+    text-align: left;
+
+    
+}
+.hero-content {
+    width: 50%;
+    transform: translateY(-80px);
+    /*this makes the text on upper side */
+}
+.cake h1{
+    text-align: center;
+    color:black;
+    background-color:rgb(218, 179, 123);
+}
+
+.cake_category{
+    display: flex;
+    gap: 20px;
+    background-color:#EE6200;
+    padding: 20px 30px;
+}
+.cake_category img{
+    height: 500px;
+    width: 480px;
+    object-fit: cover;
+    /*tells h and w to brows*/
+    border-radius: 9px;
+    /*curves the end of the img*/
+    box-shadow: 0 15px 30 px rgb(120, 70, 50,0.18);
+    /*0.18 makes the shadow of the bg look cleaner*/
+    display: flex;
+
+}
+.extracakes h1{
+    text-align: center;
+    color:black;
+    background-color:rgb(218, 179, 123);
+    gap:0px;
+    padding: 0%;
+}
+.morecakes{
+    display: flex;
+    padding: 20px 30px;
+    gap: 0px;
+    background-color:#EE6200;
+}
+.morecakes img{
+    height: 400px;
+    width: 370px;
+    object-fit: cover;
+    /*tells h and w to brows*/
+    border-radius: 9px;
+    /*curves the end of the img*/
+    box-shadow: 0 15px 30 px rgb(120, 70, 50,0.18);
+    /*0.18 makes the shadow of the bg look cleaner*/
+    display: flex;
+
+}
+.name{
+    color: darkred;
+}
+.whycravesweet h1{
+    text-align: center;
+    color:black;
+    background-color:rgb(218, 179, 123);
+
+}
+.whycravesweet h2{
+    text-align: center;
+    color:darkred;
+    
+}
+.facecards{
+    display: flex;
+    padding: 20px 30px;
+    gap: 20px;
+    background-color:rgb(165, 141, 91);
+}
+.insidefacecards img{
+    height: 400px;
+    width: 370px;
+    object-fit: cover;
+    /*tells h and w to brows*/
+    border-radius: 9px;
+    /*curves the end of the img*/
+    box-shadow: 0 15px 30 px rgb(120, 70, 50,0.18);
+    /*0.18 makes the shadow of the bg look cleaner*/
+    display: flex;
+
+}
+.facecards img{
+    width: 200px;
+    height: 200px;
+    border-radius: 30%;
+    background-color: rgb(254, 229, 205);;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 20px;
+}
+.facecards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+
+}
+
+
+.ending {
+    background-color: rgb(254, 229, 205);
+    padding: 40px;
+    text-align: center;
+    color: #70452A;
+    
+}
+
+.ending h1 {
+    color: #A84F32;
+    font-size: 35px;
+}
+
+.ending-links {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 30px 0;
+}
+
+.ending-links ol {
+    text-align: left;
+    line-height: 2;
+
+}
+
+.ending hr {
+    border: 1px solid #D99B7E;
+}
+
+.ending p {
+    line-height: 1.8;
+}
+/*mobile responsive*/
+/*to enable this mobile feature on desktop screen press F12 ,press ctrl+shift+M*/
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero,
+    .cake_category,
+    .morecakes,
+    .facecards {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .hero-content {
+        width: 100%;
+        transform: none;
+    }
+
+    .hero img,
+.cake_category img,
+.morecakes img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+    }
+
+    .feature-card {
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+    }
+
+    .ending-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}

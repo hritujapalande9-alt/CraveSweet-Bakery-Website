@@ -1,0 +1,20 @@
+#box{
+    color:rgb(85, 42, 165);
+}
+body{
+    background-color: r(000, 206, 238);
+}
+.heading1{
+    color:rgb(210, 25, 25);
+}
+.heading2{
+    color:rgb(206, 35, 19)
+}
+.heading3{
+    color:rgb(210, 16, 16)
+}
+
+button{
+    background-color: green;
+}
+<
